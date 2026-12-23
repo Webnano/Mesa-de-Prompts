@@ -1,0 +1,395 @@
+{
+  "tones": [
+    "Profesional y directo",
+    "Cordial y amable",
+    "Didáctico y sencillo",
+    "Neutral y objetivo",
+    "Motivador y práctico",
+    "Técnico y preciso",
+    "Formal y respetuoso",
+    "Ejecutivo y conciso",
+    "Cercano y colaborativo",
+    "Empático y comprensivo",
+    "Creativo y entusiasta",
+    "Persuasivo y claro"
+  ],
+  "operations": [
+    "Responder un correo",
+    "Resumir el documento",
+    "Extraer puntos clave",
+    "Identificar compromisos",
+    "Detectar inconsistencias",
+    "Realizar un análisis técnico",
+    "Identificar riesgos",
+    "Preparar un informe ejecutivo",
+    "Crear un plan de acción",
+    "Preparar una reunión",
+    "Corregir redacción",
+    "Formular preguntas",
+    "Detectar información faltante",
+    "Traducir",
+    "Consulta personalizada"
+  ],
+  "requests": [
+    "Redacta un correo con asunto, saludo y cierre. Responde cada solicitud y distingue las fechas solicitadas de las confirmadas. Evita prometer plazos sin respaldo.",
+    "Resume en cinco puntos como máximo. Conserva las cifras, los plazos y la conclusión principal.",
+    "Ordena los puntos clave por importancia. Explica en una frase por qué importa cada uno.",
+    "Prepara una tabla con compromiso, responsable, fecha y estado. Distingue acuerdos de propuestas.",
+    "Señala contradicciones y posibles errores. Cita cada fragmento y propone cómo verificarlo.",
+    "Explica los requisitos técnicos, las dependencias y las limitaciones. Separa evidencia e hipótesis.",
+    "Lista riesgos, posibles consecuencias y medidas de mitigación. Explica qué evidencia respalda cada riesgo.",
+    "Redacta un informe ejecutivo de una página con objetivo, hallazgos, riesgos y decisiones pendientes.",
+    "Organiza las acciones por prioridad con responsables, plazos y dependencias. Identifica las propuestas nuevas.",
+    "Propón una agenda con temas, preguntas, decisiones necesarias y próximos pasos.",
+    "Corrige gramática, ortografía y claridad. Conserva el sentido, las cifras y los nombres. Resume los cambios.",
+    "Formula preguntas concretas que ayuden a aclarar las dudas del documento. Agrúpalas por tema.",
+    "Identifica qué antecedentes faltan, por qué importan y a quién convendría solicitarlos.",
+    "Traduce conservando el sentido, la estructura y los términos técnicos.",
+    ""
+  ],
+  "problems": [
+    "Hay cifras o afirmaciones por verificar",
+    "El tono no se adapta al destinatario",
+    "La respuesta es larga o confusa",
+    "Faltan próximos pasos o responsables",
+    "Aparecen datos personales innecesarios",
+    "Hay juicios basados en estereotipos"
+  ],
+  "corrections": [
+    "Distingue los hechos respaldados por el material de los datos que faltan por confirmar.",
+    "Adapta el tono al destinatario y reconoce su situación con respeto.",
+    "Conserva la información esencial y usa frases breves.",
+    "Indica el siguiente paso, el responsable y el plazo solo cuando estén confirmados.",
+    "Omite identificadores personales innecesarios y usa referencias genéricas.",
+    "Sustituye los estereotipos por criterios objetivos y pertinentes a la tarea."
+  ],
+  "questions": [
+    "¿Qué necesitas y para qué? *",
+    "¿Para quién y en qué situación?",
+    "¿Cómo debe sonar la respuesta?",
+    "¿Qué forma y largo prefieres?",
+    "¿Qué debe incluir o evitar?",
+    "¿Qué datos debe usar la IA?",
+    "¿Qué quieres pulir?"
+  ],
+  "labels": [
+    "Tarea y objetivo *",
+    "Contexto y destinatario",
+    "Estilo de respuesta",
+    "Formato y extensión",
+    "Ejemplo o restricciones",
+    "Revisión final",
+    "Material de referencia"
+  ],
+  "roles": [
+    "Sin especialidad",
+    "Ingeniero civil",
+    "Ingeniero industrial",
+    "Ingeniero eléctrico",
+    "Ingeniero de sistemas",
+    "Desarrollador de software",
+    "Analista de datos",
+    "Especialista en calidad",
+    "Supervisor de operaciones",
+    "Jefe de proyectos",
+    "Especialista en recursos humanos",
+    "Docente",
+    "Editor de textos"
+  ],
+  "templates": [
+    {
+      "name": "General · tema libre",
+      "values": [
+        "Explica cómo resolver la situación descrita paso a paso.",
+        "Para alguien que necesita resolver una tarea por primera vez.",
+        "Didáctico y sencillo",
+        "Pasos numerados y una conclusión breve.",
+        "Define los términos nuevos y muestra un ejemplo sencillo.",
+        "Simplifica el paso más difícil.",
+        "[Describe la situación y el resultado que buscas]"
+      ],
+      "examples": [
+        "Explica cómo organizar archivos.",
+        "Para alguien que empieza en una oficina.",
+        "Claro y amable.",
+        "Cinco pasos cortos.",
+        "Incluye un ejemplo de nombre de archivo.",
+        "Guardo facturas y pedidos por mes.",
+        "Simplifica el segundo paso."
+      ]
+    },
+    {
+      "name": "Escribir un correo",
+      "values": [
+        "Redacta un correo para solicitar una actualización del trabajo pendiente.",
+        "Para la persona encargada del trabajo, como seguimiento de lo acordado.",
+        "Cordial y amable",
+        "Asunto y cuerpo de hasta 120 palabras.",
+        "Incluye la petición y una pregunta de cierre. Evita atribuir culpas.",
+        "Destaca la acción que espero del destinatario.",
+        "[Indica el asunto y los acuerdos previos]"
+      ],
+      "examples": [
+        "Pide una fecha de entrega por correo.",
+        "Para un proveedor que lleva dos días de retraso.",
+        "Como asistente, con un tono amable.",
+        "Asunto y dos párrafos breves.",
+        "Pide confirmación. Evita los reproches.",
+        "Pedido 42, previsto para el lunes.",
+        "Haz más breve el primer párrafo."
+      ]
+    },
+    {
+      "name": "Resumir una reunión",
+      "values": [
+        "Convierte mis notas de reunión en una minuta para dar seguimiento a los acuerdos.",
+        "Para quienes participaron y quienes necesitan ponerse al día.",
+        "Neutral y objetivo",
+        "Tabla con acuerdo, responsable y plazo. Marca los datos ausentes como «por confirmar».",
+        "Separa los acuerdos de las propuestas todavía en discusión.",
+        "Agrupa las tareas por responsable.",
+        "[Pega las notas de la reunión]"
+      ],
+      "examples": [
+        "Anota los acuerdos para darles seguimiento.",
+        "Para el equipo que faltó a la reunión.",
+        "Usa un tono neutral y claro.",
+        "Una tabla de acuerdos y fechas.",
+        "Señala los plazos sin confirmar.",
+        "Ana enviará el informe el viernes.",
+        "Separa acuerdos de temas pendientes."
+      ]
+    },
+    {
+      "name": "Resumir un texto",
+      "values": [
+        "Resume el material para identificar decisiones y riesgos.",
+        "Para mi equipo, que necesita conocer lo esencial antes de decidir.",
+        "Profesional y directo",
+        "Hasta cinco puntos y una lista de preguntas abiertas.",
+        "Conserva las cifras y distingue hechos de opiniones.",
+        "Destaca la idea central al inicio.",
+        "[Pega el texto que quieres resumir]"
+      ],
+      "examples": [
+        "Resume el informe para decidir qué mejorar.",
+        "Para mi jefa, antes de la reunión mensual.",
+        "Explica sin palabras técnicas.",
+        "Tres puntos y una conclusión.",
+        "Conserva las cifras del informe.",
+        "Este mes hubo 12 entregas tardías.",
+        "Aclara qué problema se repite."
+      ]
+    },
+    {
+      "name": "Organizar mi día",
+      "values": [
+        "Organiza mis pendientes según urgencia, plazos y tiempo disponible.",
+        "Para organizar mi jornada en función de los plazos y el tiempo disponible.",
+        "Motivador y práctico",
+        "Tabla con prioridad, tarea y duración estimada. Señala los supuestos.",
+        "Reserva tiempo para imprevistos e identifica qué se puede aplazar.",
+        "Señala qué hacer si me atraso.",
+        "[Escribe tus tareas, plazos y horas disponibles]"
+      ],
+      "examples": [
+        "Ordena mis tareas para terminar a tiempo.",
+        "Trabajo solo y tengo tres horas libres.",
+        "Dame indicaciones breves y directas.",
+        "Una lista con horarios y pausas.",
+        "Deja 20 minutos para imprevistos.",
+        "Llamar a Luis antes de las 11 y facturar.",
+        "Pon las llamadas antes del almuerzo."
+      ]
+    },
+    {
+      "name": "Programar",
+      "values": [
+        "Escribe código que resuelva la tarea descrita.",
+        "Para quien implementará y mantendrá la solución en su equipo.",
+        "Técnico y preciso",
+        "Código, instrucciones de uso y pruebas con resultados esperados.",
+        "Indica dependencias y contempla entradas vacías o incorrectas.",
+        "Explica cómo comprobar el resultado.",
+        "[Describe la función, el lenguaje y un ejemplo de entrada y salida]"
+      ],
+      "examples": [
+        "Lee un CSV y suma ventas por tienda.",
+        "Uso Python en Windows.",
+        "Explica cada paso para principiantes.",
+        "Una función y dos pruebas.",
+        "Usa solo la biblioteca estándar.",
+        "Columnas del CSV: tienda y monto.",
+        "Prueba también un archivo vacío."
+      ]
+    },
+    {
+      "name": "Redactar una carta",
+      "values": [
+        "Redacta una carta con la solicitud indicada.",
+        "Para la persona que debe evaluar mi solicitud y responderla.",
+        "Formal y respetuoso",
+        "Saludo, motivo, petición y despedida.",
+        "Explica el motivo y solicita una respuesta concreta.",
+        "Haz más visible la petición principal.",
+        "[Indica el destinatario, el motivo y la petición]"
+      ],
+      "examples": [
+        "Solicita un cambio de turno.",
+        "Para la jefa de personal.",
+        "Formal y cordial.",
+        "Una página como máximo.",
+        "Evita detalles personales.",
+        "Cambio del turno de tarde al de mañana.",
+        "Haz más clara la petición."
+      ]
+    },
+    {
+      "name": "Preparar un reporte",
+      "values": [
+        "Prepara un reporte de avances y pendientes con los datos disponibles.",
+        "Para la dirección del proyecto durante la revisión de avances.",
+        "Ejecutivo y conciso",
+        "Resumen, indicadores, desvíos y próximos pasos.",
+        "Compara lo previsto con lo realizado e indica las unidades.",
+        "Destaca las desviaciones más importantes.",
+        "[Indica el período, las metas y el avance real]"
+      ],
+      "examples": [
+        "Informa el avance semanal de la obra.",
+        "Para la dirección del proyecto.",
+        "Objetivo y concreto.",
+        "Una tabla y tres conclusiones.",
+        "Compara lo previsto con lo realizado.",
+        "Meta de 80 m. Avance real de 64 m.",
+        "Indica cuánto falta para la meta."
+      ]
+    },
+    {
+      "name": "Analizar datos u opciones",
+      "values": [
+        "Analiza la información para fundamentar una decisión. Distingue hechos de supuestos.",
+        "Para el equipo que debe elegir una alternativa y justificarla.",
+        "Neutral y objetivo",
+        "Criterios, comparación, límites y conclusión.",
+        "Usa los mismos criterios para todas las opciones y explica los supuestos.",
+        "Indica qué dato podría cambiar la conclusión.",
+        "[Pega las alternativas, sus datos y los criterios de decisión]"
+      ],
+      "examples": [
+        "Compara dos proveedores.",
+        "Compras necesita decidir hoy.",
+        "Neutral y con cifras.",
+        "Tabla y recomendación breve.",
+        "Prioriza el plazo de entrega.",
+        "A tarda 4 días y B tarda 7 días.",
+        "Explica qué dato cambiaría la decisión."
+      ]
+    },
+    {
+      "name": "Revisar sistemas informáticos",
+      "values": [
+        "Analiza el problema del sistema. Distingue síntomas de posibles causas.",
+        "Para el equipo de soporte que necesita reproducir el problema.",
+        "Técnico y preciso",
+        "Hipótesis, comprobaciones sin cambios y resultados esperados.",
+        "Prioriza comprobaciones de solo lectura y explica qué verificar.",
+        "Explica cuándo escalar el problema.",
+        "[Describe el entorno, el síntoma y cuándo ocurre]"
+      ],
+      "examples": [
+        "Investiga por qué falla el acceso.",
+        "Equipo de soporte de una oficina.",
+        "Guíame con lenguaje sencillo.",
+        "Pasos en orden de menor riesgo.",
+        "Evita cambios en producción.",
+        "Error 503 desde las 9 en tres equipos.",
+        "Indica cuándo pedir ayuda."
+      ]
+    },
+    {
+      "name": "Corregir un texto",
+      "values": [
+        "Corrige ortografía, gramática y claridad sin cambiar el sentido.",
+        "Para los lectores del texto original, respetando su nivel de conocimiento.",
+        "Profesional y directo",
+        "Texto corregido y explicación breve de los cambios.",
+        "Conserva los nombres, las cifras y la intención del autor.",
+        "Señala las correcciones que cambian el sentido.",
+        "[Pega el texto original]"
+      ],
+      "examples": [
+        "Revisa el aviso de cierre.",
+        "Para los clientes de la tienda.",
+        "Cercano y respetuoso.",
+        "Una versión lista para publicar.",
+        "Conserva nombres y fechas.",
+        "El lunes estaremos cerrado.",
+        "Explica el cambio de concordancia."
+      ]
+    },
+    {
+      "name": "Corregir código",
+      "values": [
+        "Identifica la causa probable del error y propone una corrección mínima.",
+        "Para quien mantiene el programa y necesita reproducir el fallo.",
+        "Técnico y preciso",
+        "Diagnóstico, código corregido y prueba de verificación.",
+        "Respeta las funciones existentes y evita cambios ajenos al error.",
+        "Incluye una prueba que reproduzca el error original.",
+        "[Pega el código, el error y el resultado esperado]"
+      ],
+      "examples": [
+        "Evita un fallo al calcular el promedio.",
+        "Uso Python con listas de precios.",
+        "Explica el error con palabras simples.",
+        "Cambio puntual y dos pruebas.",
+        "Conserva el nombre de la función.",
+        "sum(x)/len(x) falla si x está vacía.",
+        "Explica qué devolver si no hay datos."
+      ]
+    },
+    {
+      "name": "Supervisar un trabajo",
+      "values": [
+        "Contrasta los avances con los criterios acordados. Señala lo que falta verificar.",
+        "Para quien coordina el trabajo y debe comprobar los resultados.",
+        "Profesional y directo",
+        "Tabla de criterio, evidencia, estado y acción de seguimiento.",
+        "Marca como pendiente todo punto que carezca de evidencia.",
+        "Ordena los pendientes por prioridad.",
+        "[Indica los criterios, avances y evidencias]"
+      ],
+      "examples": [
+        "Revisa el cierre del inventario.",
+        "Para quien supervisa la bodega.",
+        "Preciso y sin atribuir culpas.",
+        "Lista de control por zona.",
+        "No des por terminado lo no verificado.",
+        "Meta de 4 zonas. Hay 3 actas firmadas.",
+        "Destaca qué evidencia falta."
+      ]
+    },
+    {
+      "name": "Planificar una reunión",
+      "values": [
+        "Prepara una agenda para alcanzar el objetivo de la reunión.",
+        "Para que cada participante sepa qué preparar y qué se debe decidir.",
+        "Cercano y colaborativo",
+        "Tabla con temas, minutos y decisiones esperadas.",
+        "Reserva tiempo para acordar responsables y próximos pasos.",
+        "Cierra con una lista de decisiones esperadas.",
+        "[Indica el objetivo, los asistentes y la duración]"
+      ],
+      "examples": [
+        "Organiza la reunión de lanzamiento.",
+        "Ventas y soporte tienen 30 minutos.",
+        "Participativo y directo.",
+        "Agenda en cuatro bloques.",
+        "Reserva cinco minutos para acuerdos.",
+        "Debemos fijar fecha y responsables.",
+        "Reduce la presentación inicial."
+      ]
+    }
+  ]
+}
