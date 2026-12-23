@@ -2,6 +2,14 @@
 
 Aplicación de escritorio en español para preparar prompts, consultar documentos y revisar respuestas. Usa Python y Tkinter en Windows, macOS y Linux. El procesamiento es local. Copia el resultado en el chat de IA que prefieras.
 
+## Descargar para Windows
+
+**[Descargar MesaDePrompts.exe para Windows x64](https://github.com/Webnano/Mesa-de-Prompts/releases/download/v0.7/MesaDePrompts.exe)** · [Ver la versión 0.7](https://github.com/Webnano/Mesa-de-Prompts/releases/tag/v0.7)
+
+Guarda el archivo y ábrelo con doble clic. Incluye Python y el lector de PDF. Requiere Windows de 64 bits con .NET Framework 4.8.
+
+La primera vez, la aplicación prepara sus componentes en `%LOCALAPPDATA%\MesaDePrompts`. Si vuelves a abrirla, se activa la ventana existente.
+
 **[Inicio rápido](#inicio-rápido) · [Código de la interfaz](mesa/ui.py) · [Plantillas](mesa/catalogo.json) · [Cómo colaborar](CONTRIBUTING.md)**
 
 ## Inicio rápido
@@ -76,7 +84,3 @@ El resultado queda en dist/MesaDePrompts.exe. El paquete incluye los avisos de P
 ## Colaboración
 
 Consulta [CONTRIBUTING.md](CONTRIBUTING.md) para modificar plantillas, probar el código y proponer cambios. Las pruebas automáticas se definen en [GitHub Actions](.github/workflows/pruebas.yml).
-
-## Distribución de Windows
-
-El ejecutable se puede adjuntar a una versión en **Releases**. La primera ejecución extrae los componentes en `%LOCALAPPDATA%\MesaDePrompts`. Cada inicio posterior de la misma versión reutiliza esos archivos y solicita activar la ventana si ya está abierta.
